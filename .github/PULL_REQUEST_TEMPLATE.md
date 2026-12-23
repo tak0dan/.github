@@ -144,7 +144,7 @@
 
 - Qué cambia y por qué (enlaza la incidencia: `Fixes #`).
 - Dependencias: paquetes, otros PR y repositorios que deben cambiar a la vez.
-- Qué repositorio, sol (sun: Sol, Sirius, Betelgeuse, Capella, Polaris, Canopus, Eirwen, Eliz, Priorus, Midra, Temple, ...) y herramienta toca.
+- Qué repositorio, Sun (sun: Sol, Sirius, Betelgeuse, Capella, Polaris, Canopus, Eirwen, Eliz, Priorus, Midra, Temple, ...) y herramienta toca.
 
 ## Tipo de cambio
 
@@ -172,17 +172,17 @@
 
 ## Compatibilidad
 
-- [ ] Funciona en cada sol al que llega el cambio. Los soles basados en Arch conservan la **instalación sin conexión** (no se descarga nada necesario durante la instalación salvo que haya red y el instalador la prefiera).
+- [ ] Funciona en cada Sun al que llega el cambio. Los Suns basados en Arch conservan la **instalación sin conexión** (no se descarga nada necesario durante la instalación salvo que haya red y el instalador la prefiera).
 - [ ] Las dependencias se declaran como «esta versión o superior» y se detectan, no se fijan a mano (sin versiones, nombres ni rutas fijas que puedan consultarse).
 - [ ] UEFI y BIOS, ext4 y Btrfs, cifrado y sin cifrar: comprobado o no afectado.
 - [ ] La actualización de una **instalación existente** funciona (migración, archivos de configuración, `.pacnew`); una instalación nueva también.
-- [ ] Soles no basados en Arch (bases NixOS, Gentoo, TempleOS): se actualiza el repositorio de herramientas correspondiente o se documenta la diferencia (`docs/tools-matrix.md`).
+- [ ] Suns no basados en Arch (bases NixOS, Gentoo, TempleOS): se actualiza el repositorio de herramientas correspondiente o se documenta la diferencia (`docs/tools-matrix.md`).
 - [ ] El orden de repositorios en `pacman.conf` se mantiene: core, extra, multilib, chaotic-aur, sunshine y luego los demás.
 - [ ] Sin regresiones en Hyprland, Plasma, XFCE u otros escritorios que el cambio toque (capturas abajo).
 
 ## Integración con la distribución y sus herramientas
 
-- [ ] La definición del sol (`pkgs/sunshine-starmap/flavors/*.json`), los módulos/ganchos del instalador, el catálogo de aplicaciones (`catalogue.toml`) y la lista de paquetes de la ISO concuerdan con el cambio.
+- [ ] La definición del Sun (`pkgs/sunshine-starmap/flavors/*.json`), los módulos/ganchos del instalador, el catálogo de aplicaciones (`catalogue.toml`) y la lista de paquetes de la ISO concuerdan con el cambio.
 - [ ] `sunshine-update`, `sunshine-doctor`, los puntos de restauración (instantáneas), `bootguard` y `sunshine-repo` siguen funcionando; el doctor informa de los problemas que este cambio pueda causar.
 - [ ] Se respeta la política de empaquetado: nombres reales del upstream, versión reducida a n-1 al asumir un paquete upstream, sin paquetes envoltorio, los metapaquetes solo contienen paquetes de Sunshine, **un paquete nuevo tiene su propio repositorio**.
 - [ ] Firma: este PR no firma ni publica nada; sin claves, tokens, contraseñas ni datos personales en archivos, registros o capturas.
@@ -212,7 +212,7 @@
 
 - Ce qui change et pourquoi (lien vers le ticket : `Fixes #`).
 - Dépendances : paquets, autres PR, dépôts qui doivent changer ensemble.
-- Quel dépôt, quel soleil (sun : Sol, Sirius, Betelgeuse, Capella, Polaris, Canopus, Eirwen, Eliz, Priorus, Midra, Temple, ...) et quel outil sont concernés.
+- Quel dépôt, quel Sun (sun : Sol, Sirius, Betelgeuse, Capella, Polaris, Canopus, Eirwen, Eliz, Priorus, Midra, Temple, ...) et quel outil sont concernés.
 
 ## Type de changement
 
@@ -240,7 +240,7 @@
 
 ## Compatibilité
 
-- [ ] Fonctionne pour chaque soleil touché par le changement. Les soleils basés sur Arch conservent l'**installation hors ligne** (rien de nécessaire n'est téléchargé pendant l'installation, sauf si le réseau existe et que l'installateur le préfère).
+- [ ] Fonctionne pour chaque Sun touché par le changement. Les Suns basés sur Arch conservent l'**installation hors ligne** (rien de nécessaire n'est téléchargé pendant l'installation, sauf si le réseau existe et que l'installateur le préfère).
 - [ ] Les dépendances sont déclarées « cette version ou supérieure » et détectées, pas codées en dur (pas de versions, noms ou chemins figés qui peuvent être déterminés).
 - [ ] UEFI et BIOS, ext4 et Btrfs, chiffré et non chiffré : vérifié ou non concerné.
 - [ ] La mise à jour d'une **installation existante** fonctionne (migration, fichiers de configuration, `.pacnew`) ; une installation neuve aussi.
@@ -250,7 +250,7 @@
 
 ## Intégration avec la distribution et ses outils
 
-- [ ] La définition du soleil (`pkgs/sunshine-starmap/flavors/*.json`), les modules/hooks de l'installateur, le catalogue d'applications (`catalogue.toml`) et la liste de paquets de l'ISO sont cohérents avec le changement.
+- [ ] La définition du Sun (`pkgs/sunshine-starmap/flavors/*.json`), les modules/hooks de l'installateur, le catalogue d'applications (`catalogue.toml`) et la liste de paquets de l'ISO sont cohérents avec le changement.
 - [ ] `sunshine-update`, `sunshine-doctor`, les points de restauration (instantanés), `bootguard` et `sunshine-repo` fonctionnent toujours ; le doctor signale les problèmes que ce changement peut causer.
 - [ ] Politique d'empaquetage respectée : vrais noms en amont, version abaissée à n-1 lors de la reprise d'un paquet amont, pas de paquets enveloppes, les métapaquets ne contiennent que des paquets Sunshine, **un nouveau paquet a son propre dépôt**.
 - [ ] Signature : cette PR ne signe ni ne publie rien ; aucune clé, jeton, mot de passe ni donnée personnelle dans les fichiers, journaux ou captures.

@@ -7,10 +7,10 @@ Gracias por ayudar. Esto aplica a todos los repositorios de Sunshine OS (la dist
 ## Principios
 
 1. **Primero las pruebas.** Un cambio sin una prueba que falle antes y pase después no está terminado. Indica qué probaste y qué no.
-2. **Compatibilidad.** Cada sol, modo de firmware, sistema de archivos y la actualización de una instalación existente. Los soles basados en Arch deben instalarse **sin conexión**: el instalador usa la red cuando existe y recurre a lo que hay en la imagen cuando no.
+2. **Compatibilidad.** Cada Sun, modo de firmware, sistema de archivos y la actualización de una instalación existente. Los Suns basados en Arch deben instalarse **sin conexión**: el instalador usa la red cuando existe y recurre a lo que hay en la imagen cuando no.
 3. **Integración.** La distribución es un solo sistema: el instalador, la Starmap, el motor de actualización, el doctor, las instantáneas, los repositorios firmados, el sitio y la documentación deben seguir coherentes tras tu cambio.
 4. **Sin valores inventados.** Colores, espaciados, tamaños y tiempos salen de fórmulas o de detección, no de constantes elegidas a ojo.
-5. **Estado honesto.** Los documentos, el sitio y las descripciones de los soles dicen qué se probó. Sin probar significa sin probar.
+5. **Estado honesto.** Los documentos, el sitio y las descripciones de los Suns dicen qué se probó. Sin probar significa sin probar.
 
 ## Flujo de trabajo
 
@@ -25,7 +25,7 @@ Gracias por ayudar. Esto aplica a todos los repositorios de Sunshine OS (la dist
 
 - **Paquetes:** compila desde el código fuente original del upstream; asume un nombre del upstream solo con el nombre real y una versión inferior (n-1); sin paquetes envoltorio; los metapaquetes (`sunshine-edition-*`, `sunshine-moon-*`) dependen solo de paquetes de Sunshine; cada paquete nuevo tiene **su propio repositorio**; dependencias como «esta versión o superior».
 - **Orden de repositorios** en `pacman.conf`: core, extra, multilib, chaotic-aur, sunshine y luego los demás (los ausentes se omiten, el resto mantiene su orden).
-- **Soles:** un sol nuevo o modificado actualiza su definición, el gancho del instalador, el paquete de arte, las herramientas (para bases no Arch, el repositorio `sunshine-tools-*` correspondiente), las pruebas y la documentación. Permanece en `available: false` hasta que pase una prueba de instalación.
+- **Suns:** un Sun nuevo o modificado actualiza su definición, el gancho del instalador, el paquete de arte, las herramientas (para bases no Arch, el repositorio `sunshine-tools-*` correspondiente), las pruebas y la documentación. Permanece en `available: false` hasta que pase una prueba de instalación.
 - **Scripts:** pasan `bash -n` y el linter del repositorio; sin rutas de usuario fijas; detecta, no supongas.
 - **Seguridad:** sin secretos, claves, tokens, contraseñas, nombres personales, correos ni fechas en commits, registros, capturas o datos de prueba. Las claves de firma y la publicación corresponden al mantenedor.
 - **Arte y texto:** las imágenes siguen la SunshineOS Image License; conserva las licencias y avisos de terceros; mantén sincronizados inglés y ucraniano donde existan ambos.
