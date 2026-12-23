@@ -1,0 +1,14 @@
+name: Feature request
+description: Suggest an improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What should it do, and for which sun or tool"}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: "Why, and what exists today"}
+  - type: textarea
+    id: test
+    attributes: {label: "How would we know it works (the test)"}
