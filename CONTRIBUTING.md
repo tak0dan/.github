@@ -1,3 +1,5 @@
+[English](CONTRIBUTING.md) | [Українська](CONTRIBUTING.uk.md) | [Español](CONTRIBUTING.es.md) | [Français](CONTRIBUTING.fr.md)
+
 # Contributing to Sunshine OS
 
 Thank you for helping. This applies to every Sunshine OS repository (the distribution, the site, the tools, the packages and the art). A repository may add stricter rules of its own.

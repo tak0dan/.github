@@ -1,3 +1,5 @@
+[English](COMMIT_MESSAGE_GUIDELINES.md) | [Українська](COMMIT_MESSAGE_GUIDELINES.uk.md) | [Español](COMMIT_MESSAGE_GUIDELINES.es.md) | [Français](COMMIT_MESSAGE_GUIDELINES.fr.md)
+
 # Commit message guidelines
 
 - First line: what changed, in the imperative, at most about 72 characters. Name the component first: `sunshine-update: run the repository order check before syncing`.
